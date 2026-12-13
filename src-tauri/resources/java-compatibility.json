@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026.11.1",
+  "preferredRuntimes": [8, 17, 21, 25],
+  "rules": [
+    {
+      "from": "1.0",
+      "to": "1.11.2",
+      "minimum": 8,
+      "recommended": 8,
+      "compatible": [8],
+      "note": "Minecraft {version} was built for Java 8."
+    },
+    {
+      "from": "1.12",
+      "to": "1.16.5",
+      "minimum": 8,
+      "recommended": 8,
+      "compatible": [8, 11],
+      "note": "Minecraft {version} runs on Java 8."
+    },
+    {
+      "from": "1.17",
+      "to": "1.17.1",
+      "minimum": 16,
+      "recommended": 17,
+      "compatible": [16, 17],
+      "note": "Minecraft {version} requires Java 16 or newer; Java 17 is the supported long-term release."
+    },
+    {
+      "from": "1.18",
+      "to": "1.20.4",
+      "minimum": 17,
+      "recommended": 17,
+      "compatible": [17, 21],
+      "note": "Minecraft {version} requires Java 17."
+    },
+    {
+      "from": "1.20.5",
+      "to": "1.21.99",
+      "minimum": 21,
+      "recommended": 21,
+      "compatible": [21, 25],
+      "note": "Minecraft {version} requires Java 21."
+    },
+    {
+      "from": "26.1",
+      "minimum": 25,
+      "recommended": 25,
+      "compatible": [25],
+      "note": "Minecraft {version} requires Java 25."
+    },
+    {
+      "software": ["forge"],
+      "from": "1.0",
+      "to": "1.12.2",
+      "minimum": 8,
+      "recommended": 8,
+      "maximum": 8,
+      "compatible": [8],
+      "note": "Forge for Minecraft {version} only works on Java 8."
+    },
+    {
+      "software": ["forge"],
+      "from": "1.13",
+      "to": "1.16.5",
+      "minimum": 8,
+      "recommended": 8,
+      "compatible": [8],
+      "note": "Forge for Minecraft {version} is only verified on Java 8."
+    },
+    {
+      "software": ["forge"],
+      "from": "1.17",
+      "to": "1.20.4",
+      "minimum": 17,
+      "recommended": 17,
+      "compatible": [17],
+      "note": "Forge for Minecraft {version} is verified on Java 17."
+    }
+  ],
+  "snapshots": [
+    { "from": "11w01a", "equivalent": "1.8" },
+    { "from": "17w06a", "equivalent": "1.12" },
+    { "from": "21w19a", "equivalent": "1.17" },
+    { "from": "21w37a", "equivalent": "1.18" },
+    { "from": "24w14a", "equivalent": "1.20.5" }
+  ]
+}

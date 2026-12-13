@@ -1,0 +1,39 @@
+[package]
+name = "spleefserver"
+description = "Host Minecraft Java Edition servers locally"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+name = "spleefserver_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+tauri-plugin-clipboard-manager = "2"
+tauri-plugin-single-instance = "2"
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+windows-sys.workspace = true
+spleef-supervisor-protocol.workspace = true
+spleef-supervisor.workspace = true
+rusqlite = { version = "0.41", features = ["bundled"] }
+reqwest = { version = "0.13", default-features = false, features = ["native-tls", "stream", "json", "http2", "system-proxy"] }
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+zip = { version = "9", default-features = false, features = ["deflate"] }
+sha2 = "0.10"
+sha1 = "0.10"
+hex = "0.4"
+uuid = { version = "1", features = ["v4"] }
+thiserror = "2"
+regex = "1"
+image = { version = "0.25", default-features = false, features = ["png"] }
+if-addrs = "0.13"

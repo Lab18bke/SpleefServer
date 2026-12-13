@@ -1,0 +1,67 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "SpleefServer",
+  "version": "1.0.0",
+  "identifier": "dev.spleefserver.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "label": "main",
+        "title": "SpleefServer",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 1024,
+        "minHeight": 680,
+        "center": true,
+        "decorations": false,
+        "dragDropEnabled": true,
+        "backgroundColor": "#121212"
+      }
+    ],
+    "security": {
+      "csp": {
+        "default-src": "'self'",
+        "script-src": "'self'",
+        "style-src": "'self' 'unsafe-inline'",
+        "img-src": "'self' data: blob: http://mcasset.localhost mcasset:",
+        "font-src": "'self' data: http://mcasset.localhost mcasset:",
+        "media-src": "'self' http://mcasset.localhost mcasset:",
+        "connect-src": "ipc: http://ipc.localhost http://mcasset.localhost mcasset:"
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "publisher": "SpleefServer",
+    "category": "Utility",
+    "shortDescription": "Host Minecraft Java Edition servers locally",
+    "longDescription": "SpleefServer hosts Minecraft Java Edition servers on your PC, downloading the right Java runtime automatically.",
+    "copyright": "SpleefServer. Not affiliated with Mojang or Microsoft.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "displayLanguageSelector": false
+      }
+    }
+  }
+}
